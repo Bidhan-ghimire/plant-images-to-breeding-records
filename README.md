@@ -5,6 +5,7 @@
 [![GitHub clones since tracking began](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/plant-images-to-breeding-records/clones.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/plant-images-to-breeding-records)
 [![Unique cloners over 14 days](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/plant-images-to-breeding-records/cloners.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/plant-images-to-breeding-records)
 [![Repository views since tracking began](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/plant-images-to-breeding-records/views.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/plant-images-to-breeding-records)
+[![I used this research](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/plant-images-to-breeding-records/used.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/issues/1#issuecomment-7968585362 "Add a public thumbs-up reaction to this project's comment")
 
 Manual trait measurement is labor-intensive, time-consuming, and can be inconsistent. This demonstration turns plant images into traceable breeding observations. Crop Ontology defines each observation variable through **trait, method, and scale**—what is measured, how, and how the result is expressed. BrAPI provides a shared interface for transferring these records between breeding databases and data-collection or analysis tools.
 
